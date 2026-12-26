@@ -91,7 +91,7 @@ Your library, as a side-scrolling fighter. Every console is a shop on a neon str
 
 | Rain | Snow |
 |---|---|
-| ![Paper Tiger in the rain: console shops on a wet street, with the fighter outside the Nintendo 64 arcade](images/paper-tiger-rain.jpg) | ![Paper Tiger in the snow: the fighter outside the Genesis shop, with a thug on each side](images/paper-tiger-snow.jpg) |
+| ![Paper Tiger in the rain: console shops on a wet street, with the fighter outside the Nintendo 64 arcade](images/paper-tiger-rain.jpg) | ![Paper Tiger in the snow: the fighter outside the Nintendo 64 arcade, with one thug knocked out and another waiting](images/paper-tiger-snow.jpg) |
 | **Clear sky** | **All games and Favorites** |
 | ![Paper Tiger under a clear sky, outside the Android shop](images/paper-tiger-clear.jpg) | ![All games is a cinema under a full moon, beside a shrine for favorites](images/paper-tiger-landmarks.jpg) |
 | **The way in** | **Your games** |
