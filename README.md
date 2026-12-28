@@ -13,6 +13,10 @@
 </p>
 
 <p align="center">
+  <a href="#seaglass"><img src="images/seaglass-village.gif" width="760" alt="Seaglass's Big Picture: a bear in a straw hat walks a boardwalk of beach houses, each with a console's sign"></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/Mirmire-Launcher/mirmire/releases/latest"><b>⬇️ Get Mirmire</b></a>
   &nbsp;·&nbsp;
   <a href="#install"><b>📲 Install one</b></a>
@@ -20,6 +24,8 @@
   <a href="#homestead"><b>🌻 Homestead</b></a>
   &nbsp;·&nbsp;
   <a href="#paper-tiger"><b>🐯 Paper Tiger</b></a>
+  &nbsp;·&nbsp;
+  <a href="#seaglass"><b>🐚 Seaglass</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/Mirmire-Launcher/mirmire/blob/main/docs/GUIDE.md"><b>📖 User guide</b></a>
 </p>
@@ -30,6 +36,7 @@
 |---|---|---|---|---|
 | <img src="images/homestead-icon.webp" width="48" alt=""> | **[Homestead](#homestead)** | A living pixel-art farm that follows your seasons, clock and weather | Theme + Big Picture | 95 MB + 36 MB |
 | <img src="images/paper-tiger-icon.png" width="48" alt=""> | **[Paper Tiger](#paper-tiger)** | A neon street to fight your way down, where every console is a shop | Theme + Big Picture | 11 MB + 16 MB |
+| <img src="images/seaglass-icon.png" width="48" alt=""> | **[Seaglass](#seaglass)** | A village by the sea in 3D, with a beach house for every console | Theme + Big Picture | 9 MB + 9 MB |
 
 ## Homestead
 
@@ -132,6 +139,60 @@ The rest of Mirmire to match. Its menu is a Japanese ticket machine: pick a game
 - **Prefer it still?** Turn off animations in Mirmire: the street stands still and games start at once.
 - **What the Big Picture can do:** see your games, download and start them, see the device's battery and how busy it is, and see your profile's name and picture and the weather. It can't use the internet.
 - **Lettering:** the Awesome South Korea font, free for personal and commercial use.
+
+## Seaglass
+
+Your library, in a village by the sea. Every console is a beach house on the boardwalk, the neighbours have opinions about your games, and the cove keeps your time of day.
+
+### The village
+
+| Morning | Dusk |
+|---|---|
+| ![Seaglass by day: the bear outside the PlayStation cottage, with a rabbit neighbour and a crab](images/seaglass-day.jpg) | ![Seaglass at dusk: the same boardwalk under an orange sky](images/seaglass-dusk.jpg) |
+| **Night** | **The boardwalk** |
+| ![Seaglass at night: lit windows, lanterns and the moon on the water](images/seaglass-night.jpg) | ![The bear outside the Nintendo 64 boathouse, with the ferry going by behind](images/seaglass-village.jpg) |
+| **The way in** | **Your games** |
+| ![Welcome to Seaglass Cove: the ferry sets out while the village loads](images/seaglass-welcome.jpg) | ![Inside the NES house: covers on the shelves, and Castlevania's details below](images/seaglass-inside.jpg) |
+
+- 🏠 **A house for every console:** cottages, boathouses, a surf shop, a mill and an observatory, each with the console's sign out front. A lighthouse keeps all your games, a shell stall your favorites, and a campfire the ones you played last.
+- 🐻 **Neighbours with opinions:** they stop on the boardwalk to say what they think, and whoever lives in a house is at home when you go in.
+- 🫙 **Sea glass for time played:** a jar beside each game fills the more you play it.
+- ⭐ **A gold star by every house:** collect them all.
+- 🌅 **Your clock:** daylight, dusk at 17:00 and night at 20:00, when the lanterns and windows come on. The tide comes in and goes out through the day.
+- 🌧️ **Your weather:** rain and grey skies from the city in your Weather widget. The Big Picture gets the conditions, never your city.
+- 🎲 **Different each visit:** the houses, their colors and who lives where are dealt again every time.
+- 🎵 **Its own music:** tunes for the morning, the day, dusk and the night, over the sound of the shore.
+
+| Button | Outside | Inside a house |
+|---|---|---|
+| **Left** / **Right** | Walks to the next house | Moves along the shelf |
+| **A** | Goes in | Plays the game, or opens its page if it's only on your storage |
+| **B** | | Goes back outside |
+| **X** | Opens the village's options: a surprise pick, search and Mirmire's menu | Marks a favorite |
+| **Y** | Collects the house's gold star | Opens the game's page |
+| **L1** / **R1** | | Turn the page |
+| **L2** / **R2** | | Change house |
+| **Up** | | From the top shelf, opens **Browse**: jump to a letter, large covers, favorites, on device, unplayed, or the neighbour's pick |
+
+### The theme
+
+The rest of Mirmire to match. Home is a boardwalk: the game you're continuing on a card, and a house for every console beside it. A crab walks the planks, and games open with a ferry crossing at sunset.
+
+| Home | Consoles |
+|---|---|
+| ![Seaglass's Home: Harvest Moon on the card to continue, and the boardwalk's houses below](images/seaglass-theme-home.jpg) | ![Seaglass's consoles, each with its controller on a cream tile](images/seaglass-theme-consoles.jpg) |
+
+![A console's games in Seaglass: Castlevania Bloodlines selected, over the village's fruit stand](images/seaglass-theme-games.jpg)
+
+### Good to know
+
+- **Two parts, one press.** Install the theme, and Mirmire asks whether to get the Big Picture too before downloading anything. Each also works without the other.
+- **Get Mirmire 1.6.28 or later.** The boardwalk on Home and the ferry came with it. On an older one, from 1.6.27, the Big Picture works and the theme shows the usual Home.
+- **Music** turns on the first time you install the theme. **Settings › Look** turns it off.
+- **It's 3D.** A recent handheld or phone draws it smoothly; on a slow device the village turns its shadows off by itself.
+- **Prefer it still?** Turn off animations in Mirmire for a still cove.
+- **What the Big Picture can do:** see your games and start them, and see your profile's name and picture and the weather. It can't use the internet.
+- **Models:** drawn with three.js. Some models are by trivial.cat, alfance, Fantom Matter, EdwiixGG, stealth86, cotman sam and Erroratten (Creative Commons Attribution 4.0, from Sketchfab), and others are from the public-domain KayKit, Kenney and Tiny Treats sets. The full credits come inside the download.
 
 ## Install
 
