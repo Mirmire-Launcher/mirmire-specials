@@ -1,0 +1,93 @@
+{
+  "entries": [
+    {
+      "id": "homestead",
+      "name": "Homestead",
+      "author": "Mirmire",
+      "description": "A living pixel-art farm that follows your seasons, clock and weather, with carved wooden menus and its own music. Goes with the Homestead Big Picture, which it offers before it downloads.",
+      "kind": "theme",
+      "zip": "homestead.zip",
+      "bytes": 95180649,
+      "sha256": "10c13833cbc80f1df60887a8b224bbc504972296971bb66fdbe9e170b233b7d1",
+      "screenshots": [
+        "screenshots/homestead.jpg",
+        "screenshots/homestead-2.jpg"
+      ],
+      "dark": true,
+      "colors": {
+        "primary": "#FFCD74",
+        "onPrimary": "#301A11",
+        "secondary": "#BCE798",
+        "background": "#20151D",
+        "surface": "#302024",
+        "onSurface": "#FFEFD4",
+        "surfaceVariant": "#482E2D",
+        "onSurfaceVariant": "#E1C4AA"
+      },
+      "bigPicture": "homestead",
+      "previews": [
+        "previews/homestead.png"
+      ]
+    },
+    {
+      "id": "paper-tiger",
+      "name": "Paper Tiger",
+      "author": "Mirmire",
+      "description": "A neon backstreet after hours, with a ticket machine for a menu, a lit icon for each console, your weather and its own music. Goes with the Paper Tiger Big Picture, which it offers before it downloads.",
+      "kind": "theme",
+      "zip": "paper-tiger.zip",
+      "bytes": 11119781,
+      "sha256": "a7f80ffd1a83bbd75a990935c5d5339af33cb6c1ee35c165e3d299c1bc58734a",
+      "screenshots": [
+        "screenshots/paper-tiger.jpg",
+        "screenshots/paper-tiger-2.jpg",
+        "screenshots/paper-tiger-3.jpg"
+      ],
+      "dark": true,
+      "colors": {
+        "primary": "#FFD166",
+        "onPrimary": "#1C1022",
+        "secondary": "#2DE2E6",
+        "background": "#0B1026",
+        "surface": "#141732",
+        "onSurface": "#FFF1D6",
+        "surfaceVariant": "#26284F",
+        "onSurfaceVariant": "#D7D7F4"
+      },
+      "bigPicture": "paper-tiger",
+      "previews": [
+        "previews/paper-tiger.png"
+      ]
+    },
+    {
+      "id": "seaglass",
+      "name": "Seaglass",
+      "author": "Mirmire",
+      "description": "A seaside boardwalk with a house for each console, a sunset ferry, and a soundtrack of its own. The village follows your local time from daylight to dusk and night.",
+      "kind": "theme",
+      "zip": "seaglass.zip",
+      "bytes": 10405334,
+      "sha256": "ef14e81fdebddd02b7a4923cbf32002ab724c31da53beaf009a45745d883d65a",
+      "screenshots": [
+        "screenshots/seaglass.jpg",
+        "screenshots/seaglass-2.jpg",
+        "screenshots/seaglass-3.jpg"
+      ],
+      "dark": false,
+      "colors": {
+        "primary": "#086865",
+        "onPrimary": "#FFFFFF",
+        "secondary": "#B94738",
+        "background": "#FFF6DF",
+        "surface": "#FFFAED",
+        "onSurface": "#123F4A",
+        "surfaceVariant": "#F3E7C8",
+        "onSurfaceVariant": "#3E6465"
+      },
+      "bigPicture": "seaglass",
+      "previews": [
+        "previews/seaglass.png"
+      ]
+    }
+  ]
+}

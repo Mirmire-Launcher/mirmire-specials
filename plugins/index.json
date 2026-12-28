@@ -1,0 +1,80 @@
+{
+  "plugins": [
+    {
+      "id": "homestead",
+      "name": "Homestead",
+      "author": "Mirmire",
+      "version": 25,
+      "description": "Browse games on a living farm. The seasons, lighting and weather follow your device clock and Home Weather widget. Select opens the theme menu, where a character from OpenPets can take the farmer's place. Internet is used only for those characters.",
+      "permissions": [
+        "library",
+        "system",
+        "homecontext",
+        "internet"
+      ],
+      "sites": [],
+      "api": 12,
+      "kind": "bigpicture",
+      "category": null,
+      "icon": "icons/homestead.webp",
+      "screenshots": [
+        "screenshots/homestead-consoles.jpg"
+      ],
+      "zip": "homestead.zip",
+      "bytes": 35723368,
+      "sha256": "952b98231ad0e05ad913a024e58aaa49ad66202cf826a527742b4ea4f4a60571"
+    },
+    {
+      "id": "paper-tiger",
+      "name": "Paper Tiger",
+      "author": "Mirmire",
+      "version": 21,
+      "description": "Fight your way down a neon street where every console is a shop. Kick its door in to see your games as posters, and start one by going through the wall. The rain or snow follows your Weather widget. Select opens the street menu.",
+      "permissions": [
+        "library",
+        "homecontext",
+        "system"
+      ],
+      "sites": [],
+      "api": 12,
+      "kind": "bigpicture",
+      "category": null,
+      "icon": "icons/paper-tiger.png",
+      "screenshots": [
+        "screenshots/paper-tiger-street.jpg",
+        "screenshots/paper-tiger-wall.jpg",
+        "screenshots/paper-tiger-entrance.jpg",
+        "screenshots/paper-tiger-landmarks.jpg"
+      ],
+      "zip": "paper-tiger.zip",
+      "bytes": 16471061,
+      "sha256": "68b1684bd31253d67e2cefbe9192e80bee0f5b9759d167ea9c0521b8ff980f21"
+    },
+    {
+      "id": "seaglass",
+      "name": "Seaglass",
+      "author": "Mirmire",
+      "version": 14,
+      "description": "A beach village in 3D where every console is a house. Walk the boardwalk, step inside to browse the shelves, and watch a jar fill with sea glass the more you play. The light, weather and tide follow your clock and Home Weather widget. Select searches.",
+      "permissions": [
+        "library",
+        "homecontext"
+      ],
+      "sites": [],
+      "api": 13,
+      "kind": "bigpicture",
+      "category": null,
+      "icon": "icons/seaglass.png",
+      "screenshots": [
+        "screenshots/seaglass-village.jpg",
+        "screenshots/seaglass-inside.jpg",
+        "screenshots/seaglass-welcome.jpg",
+        "screenshots/seaglass-dusk.jpg",
+        "screenshots/seaglass-night.jpg"
+      ],
+      "zip": "seaglass.zip",
+      "bytes": 10004148,
+      "sha256": "c7c26fddc1a5f291714cb484ec2e681ea8bac850aa8dffa984ca38b81f2b1cb6"
+    }
+  ]
+}
