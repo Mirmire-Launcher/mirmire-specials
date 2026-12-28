@@ -36,7 +36,7 @@
 |---|---|---|---|---|
 | <img src="images/homestead-icon.webp" width="48" alt=""> | **[Homestead](#homestead)** | A living pixel-art farm that follows your seasons, clock and weather | Theme + Big Picture | 95 MB + 36 MB |
 | <img src="images/paper-tiger-icon.png" width="48" alt=""> | **[Paper Tiger](#paper-tiger)** | A neon street to fight your way down, where every console is a shop | Theme + Big Picture | 11 MB + 16 MB |
-| <img src="images/seaglass-icon.png" width="48" alt=""> | **[Seaglass](#seaglass)** | A village by the sea in 3D, with a beach house for every console | Theme + Big Picture | 9 MB + 9 MB |
+| <img src="images/seaglass-icon.png" width="48" alt=""> | **[Seaglass](#seaglass)** | A village by the sea in 3D, with a beach house for every console | Theme + Big Picture | 10 MB + 10 MB |
 
 ## Homestead
 
